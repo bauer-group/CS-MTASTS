@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.4.14](https://github.com/bauer-group/CS-MTASTS/compare/v0.4.13...v0.4.14) (2026-12-09)
+
+### 🔧 Maintenance
+
+* **deps:** update base image python-alpine [skip ci] ([893500e](https://github.com/bauer-group/CS-MTASTS/commit/893500ed14be1db34719898c431c63b51cd684f5))
+* update Dockerfile version to 0.4.13 ([f803baf](https://github.com/bauer-group/CS-MTASTS/commit/f803baf8f27adfca68cbac168a89a9a3dd88ff1c))
+
 ## [0.4.13](https://github.com/bauer-group/CS-MTASTS/compare/v0.4.12...v0.4.13) (2026-11-23)
 
 ### 🐛 Bug Fixes
